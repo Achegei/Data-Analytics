@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+:root{
+  --bg: #0f1724;
+  --card:#0b1320;
+  --muted:#9aa4b2;
+  --accent:#7c3aed;
+  --accent-2:#06b6d4;
+  --glass: rgba(255,255,255,0.04);
+}
+html,body,reportview-container,main{background:linear-gradient(180deg,#071123 0%, #071827 60%);font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;margin:0;padding:0}
+.header{
+  display:flex;align-items:center;gap:16px;padding:18px 24px;border-radius:12px;color:white
+}
+.brand{
+  display:flex;flex-direction:column
+}
+.brand h1{margin:0;font-weight:800;letter-spacing: -0.5px;font-size:20px}
+.brand p{margin:0;color:var(--muted);font-size:12px}
+.kpi-row{display:flex;gap:16px;margin:18px 0}
+.kpi-card{padding:16px;border-radius:12px;box-shadow:0 8px 28px rgba(2,6,23,0.6);min-width:200px;position:relative;overflow:hidden}
+.kpi-card::after{content:'';position:absolute;inset:0;opacity:0.18;mix-blend-mode:overlay}
+.kpi-card:nth-child(1){background:linear-gradient(135deg,#ff5f6d,#ffc371)}
+.kpi-card:nth-child(2){background:linear-gradient(135deg,#3ad59f,#06b6d4)}
+.kpi-card:nth-child(3){background:linear-gradient(135deg,#5ee7df,#b490ca)}
+.kpi-card:nth-child(4){background:linear-gradient(135deg,#7c3aed,#06b6d4)}
+.kpi-card .kpi-label{color:rgba(255,255,255,0.9);font-size:12px}
+.kpi-value{font-size:22px;font-weight:800;color:white;text-shadow:0 2px 8px rgba(0,0,0,0.45)}
+
+/* Accent glow */
+.kpi-card .kpi-value::before{content:'';position:absolute;left:0;right:0;top:0;bottom:0;filter:blur(18px);opacity:0.12}
+.panel{background:var(--glass);padding:16px;border-radius:12px;margin-top:12px}
+.section-title{color:var(--muted);font-size:13px;margin-bottom:8px}
+.cta{background:linear-gradient(90deg,var(--accent),var(--accent-2));padding:8px 12px;border-radius:10px;color:white;font-weight:600}
+
+/* make charts full width */
+.stChart>div{border-radius:8px}
